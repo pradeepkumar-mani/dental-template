@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Dental Navbar</title>
+  <link rel="stylesheet" href="./index.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <div class="container py-4 col col-md-12">
+    <div class="d-flex flex-wrap justify-content-between align-items-center text-secondary small  ">
+      <div class="topgap ">
+        <!-- Phone -->
+        <div class="d-flex align-items-center ms-3">
+          <i class="bi bi-telephone-fill text-primary "></i>
+          <span class="chineseword me-2"> 略 </span> <span class="topstyle "> +01234 587 890</span>
+        </div>
+
+        <!-- Address -->
+        <div class="d-flex align-items-centerk ">
+          <i class="bi bi-geo-alt-fill text-primary me-2"></i>
+          <span> <img src="./images/Vector (1).png" class="mb-1 me-2" alt=""> </span><span class="topstyle "> Jl.
+            Patlmura II No. 18, Denpasar</span>
+        </div>
+      </div>
+
+      <!-- Hours -->
+      <div class="d-flex align-items-center me-3">
+        <i class="bi bi-calendar-week-fill text-primary "></i>
+        <span> <img src="./images/Group.png" class="mb-1 " alt=""> </span><span class="topstyle ms-2"> Monday -
+          Saturday: 9 am - 11.30 pm </span>
+      </div>
+
+    </div>
+  </div>
+
+
+
+  <!--nav starts-->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="./images/logo 1.png" alt="Dental Logo">
+
+      </a>
+
+      <!-- Toggle for mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav links -->
+      <div class="collapse navbar-collapse text-center justify-content-evenly" id="navbarNav">
+        <ul class="navbar-nav ms-4 ">
+          <li class="nav-item ">
+            <a class="nav-link   ms-3 " href="#" style="color: rgba(50, 103, 255, 1) ;">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link  ms-3" href="#">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link  ms-3" href="#">Services</a>
+          </li>
+          <li class="nav-item dropdown ms-3">
+            <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown">
+              Page
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Page 1</a></li>
+              <li><a class="dropdown-item" href="#">Page 2</a></li>
+            </ul>
+          </li>
+          <li class="nav-item ms-3">
+            <a class="nav-link " href="#">Contact Us</a>
+          </li>
+        </ul>
+        <a href="#" class="btn btn-appointment ms-5 ">Make an Appointment</a>
+      </div>
+    </div>
+  </nav>
+
+  <!--Nav Ends-->
+
+  <div class="container ps-5 ">
+    <div class="row d-flex ">
+      <div class="col mt-5 pt-5 col-lg-6">
+        <p class="dentic pt-5 ms-3"><img src="./images/hand.png" alt=""> Hey! We Are Dentic</p>
+        <p class="helping pt-4">Helping You to Bring Back Your Happy Smile</p>
+        <p class="description1 pt-3 ms-1">Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
+          Aenean commodo ligula eget dolor. Aenean massa. Cum sociis
+          natoque penatibus et magnis dis parturient.</p>
+      </div>
+
+      <div class="col pt-2 mt-3 col-lg-6 ">
+        <img src="./images/div.elementor-widget-wrap (3).png" class="doctor1 mt-5" alt="">
+
+      </div>
+
+    </div>
+  </div>
+
+  <!--booking-->
+  <div class="container  bookingalign">
+    <div class="form-box col col-lg-10 ms-4 shadow-md position-relative">
+      <form class="row  align-items-end ">
+        <div class="col-lg-3 col-md-3">
+          <label class="form-label-icon" for="email">
+            <i class="bi bi-envelope"></i> <span class="text-dark">Email Address</span>
+          </label>
+          <input type="email" class="form-control" id="email" placeholder="Your Email">
+        </div>
+        <div class="col-lg-3 col-md-3">
+          <label class="form-label-icon" for="phone">
+            <i class="bi bi-telephone"></i><span class="text-dark"> Phone Number</span>
+          </label>
+          <input type="tel" class="form-control" id="phone" placeholder="Telephone">
+        </div>
+        <div class="col-lg-3 col-md-3">
+          <label class="form-label-icon" for="date">
+            <i class="bi bi-calendar"></i> <span class="text-dark"> Date</span>
+          </label>
+          <input type="date" class="form-control" id="date" placeholder="Date">
+        </div>
+        <div class="col-lg-3 col-md-3 mt-2">
+          <button type="submit" class="btn btn-primary btn-book">
+            <i class="bi bi-send-fill me-2"></i>Book Now
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!--services-->
+
+  <div class="container mt-5 pt-1  text-center">
+    <div class="row mt-5">
+
+      <div class="col col-lg-4 ">
+        <img src="./images/div.icon.png" alt="">
+        <p class="servicename pt-3 ">Affordable Price</p>
+        <p class="servicedes">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus nec.</p>
+      </div>
+
+      <div class="col  col-lg-4 ">
+        <img src="./images/div.icon (1).png" alt="">
+        <p class="servicename pt-3">Professional Dentist</p>
+        <p class="servicedes">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus nec.</p>
+      </div>
+
+      <div class="col  col-lg-4 ">
+        <img src="./images/div.icon (2).png" alt="">
+        <p class="servicename pt-3">Satisfactory Service</p>
+        <p class="servicedes">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus nec.</p>
+      </div>
+
+
+
+    </div>
+  </div>
+
+
+  <!--services2-->
+
+  <div class="container pt-5 mt-4 ">
+    <div class="row d-flex mt-5 ">
+
+      <div class="col-lg-6 text-center">
+        <img src="./images/div.elementor-widget-wrap (5).png" alt="">
+
+      </div>
+
+      <div class="col col-lg-6 pt-5 mt-5 px-5">
+        <p class="moreabout mt-4">More About Us</p>
+        <p class="besttrust pt-3">The Best Dental Clinic
+          That You Can Trust</p>
+        <p class="lorem1 pt-3 ">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget
+          dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient.</p>
+        <p class="lorem2 pt-3">Nullam quis ante. Etiam sit amet orci eget eros faucibus tincidunt. Duis leo. Sed
+          fringilla mauris sit amet nibh.</p>
+        <img src="./images/div.elementor-container (2).png" class="pt-3" alt="">
+
+        <div class="btn btn-primary py-2 px-4 mt-5">Learn More</div>
+        <div class="btn text-primary py-2 px-4 shadow-md fw-semibold mt-5 ms-3">Make an Apponintment</div>
+      </div>
+
+
+    </div>
+  </div>
+
+  <!--services 3-->
+  <div class="container pt-5 ">
+    <div class="row pt-5 ">
+      <div class="col col-lg-4 pt-5">
+
+        <p class="whychoose pt-5 ps-1">Why Choose Us</p>
+        <p class="helpingyour">Helping Your
+          Dental Problems</p>
+        <p class="lorem3">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.
+          Aenean massa. Cum sociis natoque penatibus et magnis dis parturient.</p>
+        <img src="./images/div.progress-skill-bar.png" class="pt-4" alt="">
+        <img src="./images/div.progress-skill-bar (1).png" class="pt-5" alt="">
+      </div>
+
+      <div class="col col-lg-4 pt-5">
+        <img src="./images/chinesedoc.png" alt="">
+
+      </div>
+
+
+      <div class="col col-lg-4 ps-5 col-sm-9 mt-5 services3 h-75 shadow-lg">
+        <p class="hesitate  pt-5">Don't Hesitate to Do Consultation</p>
+        <p class="lorem4 col-lg-11"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus
+          nec.</p>
+        <p class="d-flex pt-3 text-dark fw-bold justify-content-between col-lg-9">
+          <span class="text-dark">Monday - Friday</span>
+          <span class="text-secondary fw-semibold ">8AM - 10PM</span>
+        </p>
+        <p class="d-flex  text-dark fw-bold justify-content-between col-lg-9">
+          <span class="text-dark">Saturday</span>
+          <span class="text-secondary fw-semibold ">8AM - 10PM</span>
+        </p>
+        <p class="d-flex  text-dark fw-bold justify-content-between col-lg-9">
+          <span class="text-dark">Sunday</span>
+          <span class="text-secondary fw-semibold ">8AM - 10PM</span>
+        </p>
+
+        <div class="button btn btn-primary py-2 mb-4 px-3 ms-5 mt-4">Call +01234 567 890</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container shadow-md pt-5 mt-4 py-5">
+
+    <div class="row mt-5">
+      <div class="col col-lg-3"><img src="./images/happyclinet.png" alt=""></div>
+      <div class="col col-lg-3"><img src="./images/exp.png" alt=""></div>
+      <div class="col col-lg-3"><img src="./images/staff.png" alt=""></div>
+      <div class="col col-lg-3"><img src="./images/online.png" alt=""></div>
+
+    </div>
+  </div>
+
+  <!--large cover services-->
+
+  <div class="container mt-4 img-fluid">
+    <div class="row">
+      <div class="col-lg-6 "><img src="./images/largeservice1.png" class="img-fluid" alt=""></div>
+      <div class="col-lg-6 "><img src="./images/largeservice2.png" class="img-fluid" alt=""></div>
+    </div>
+  </div>
+
+
+  <!--Services last part-->
+  <div class="container ">
+    <div class="row text-center pt-5 mt-4">
+      <p class="ourservices">Our Services</p>
+      <p class="services ">Services</p>
+      <p class="lorem5 mt-3">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula aenean
+        massa.</p>
+    </div>
+    <div class="row mt-4 g-5">
+      <div class="col col-lg-4 col-md-6"><img src="./images/service1.png" alt=""></div>
+      <div class="col col-lg-4 col-md-6"> <img src="./images/service2.png" alt=""></div>
+      <div class="col col-lg-4  col-md-6"> <img src="./images/service3.png" alt=""></div>
+      <div class="col col-lg-4 col-md-6"> <img src="./images/service4.png" alt=""></div>
+      <div class="col col-lg-4 col-md-6"> <img src="./images/service5.png" alt=""></div>
+      <div class="col col-lg-4  col-md-6"> <img src="./images/service6.png" alt=""></div>
+
+    </div>
+
+  </div>
+
+  <!--client review-->
+  <div class="container d-flex mt-5 pt-5 flex-wrap">
+    <div class="row col-lg-6">
+
+      <p class="testimonial ps-5">Our Testimonial</p>
+      <p class="honestreview col-lg-10 mt-2">The Honest Review From Our Client</p>
+      <p class="lorem6 col-md-9 ">Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
+        Aenean commodo ligula eget dolor. Aenean massa. Cum sociis
+        natoque penatibus et magnis dis parturient.</p>
+
+      <button class="button btn btn-primary mt-3 col-sm-4 col-lg-4">See All Review</button>
+
+    </div>
+
+    <div class="row col-lg-6 mt-4 ">
+      <img src="./images/client1.png" alt="">
+      <img src="./images/client2.png" class="mt-4" alt="">
+    </div>
+  </div>
+  <!--best services-->
+  <div class="container mt-4">
+    <div class="row mt-4 ">
+      <div class="col me-5">
+        <img src="./images/bestservices.png" class="img-fluid " alt="">
+
+
+      </div>
+    </div>
+  </div>
+
+  <!--blog-->
+  <div class="container mt-5">
+          <p class="blog text-center">Our Blogs</p>
+          <p class="lorem7 text-center pt-4">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.</p>
+
+    <div class="row gx-5 text-center">
+       <div class="col-lg-4 mt-5 ">
+               <img src="./images/blogimg1.png" alt="">
+               <p class="blogcap pt-4">Oral Cancer Awareness: Signs, Symptoms, and Prevention</p>
+               <p class="lorem8">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque...</p>
+                <button class="btn btn-primary mt-2">Read More</button>
+       </div>
+       <div class="col-lg-4 mt-5">
+               <img src="./images/blogimg2.png" alt="">
+               <p class="blogcap pt-4">The Dos and Don’ts of Teeth
+Whitening: Expert Advice</p>
+               <p class="lorem8">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque...</p>
+                <button class="btn btn-primary mt-2">Read More</button>
+       </div>
+       <div class="col-lg-4 mt-5">
+               <img src="./images/blogimg3.png" alt="">
+               <p class="blogcap pt-4">Oral Health for All Ages: Tips for
+Kids, Teens, and Adults</p>
+               <p class="lorem8">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque...</p>
+                <button class="btn btn-primary mt-2">Read More</button>
+       </div>
+    </div>
+  </div>
+<!--contact-->
+<div class="container mt-5">
+
+  <div class="row mt-5 d-flex gx-5 bcolor">
+           <div class="col-lg-6 mt-5 pt-5 bcolor ">
+<p class="contactus ps-4 pt-5 mt-5">Contact Us</p>
+<p class="becomenext mt-4">Become The Next Our</p>
+<P class="lorem9 pt-3 mt-4">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.</P>
+<button class="btn btn-primary py-3 mt-3">Book an Appointment</button>
+           </div>
+
+<div class="col-lg-6 text-center ">
+                <img src="./images/dentist-hold-with-denture.png.png" class="mt-5 bcolor " alt="">
+
+</div>
+
+</div>
+  </div>
+
+
+  <!--footer-->
+<div class="container-fluid pb-0 mt-4 py-5" style="background-color: #000A2D; ">
+<div class="row ">
+       <div class="col  ms-5 ps-4">
+                 <img src="./images/footerlogo (2).png" alt="">
+</div>
+<div class="col ms-4 ps-4 ">
+        <P class="footertitle">Helpfull Link</P>
+      
+          <p class="footertitle1 mt-4">Privacy Policy</p>
+          <p class="footertitle1 pt-2">Support</p>
+          <p class="footertitle1 pt-2">FAQ</p>
+          <p class="footertitle1 pt-2">Terms & Conditions</p>
+</div>
+
+<div class="col ">
+        <P class="footertitle">Contact Us</P>
+
+            <div class="form-group mt-4 col-lg-8">
+    <input type="email" class="form-control " id="exampleInputemail1" placeholder="Your Email..">
+ <button class="btn btn-primary  mt-3">Sign up</button>
+  </div>
+          <p class="footertitle1 mt-4 pt-2">Jl. Patimura II No. 18, Denpasar</p>
+          <p class="footertitle1 pt-2"> 略 +01234 567 890</p>
+        
+</div>
+
+</div>
+
+
+</div>
+
+
+
+  <!--script-->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
